@@ -25,3 +25,9 @@ Sem dependências. O núcleo é Python puro e os testes cobrem aprovação, depe
 ## Estado atual
 
 O motor de coordenação está aqui. Conectores de execução e persistência ficam fora deste repositório, então ele roda em memória — bom para testar as regras, não é onde a operação mora.
+
+## Como se conecta ao ecossistema BACCA
+
+O [Escritório Virtual](https://github.com/cust0diodev/virtual-office) é a camada visual de acompanhamento do trabalho. A sede privada ganhou uma organização por andares e áreas; isso não altera as regras de aprovação de planos nem transforma uma indicação visual em execução real. O motor público deste repositório continua independente dos conectores operacionais.
+
+[Portfólio de soluções BACCA](https://portfolio.baccacompany.tech/)
